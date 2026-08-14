@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+build/
+dist/
+models/*.task
+models/*.joblib
+models/static_model.json
+models/dynamic_model.json
+datasets/*.jsonl
+datasets/debug-images/
+artifacts/*
+!artifacts/.gitkeep
+*.log

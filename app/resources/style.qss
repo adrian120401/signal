@@ -1,0 +1,43 @@
+* { font-family: "Segoe UI", "Inter", sans-serif; font-size: 14px; color: #E9EEF7; }
+QWidget#Root, QWidget#Splash, QWidget#ReelStage { background: #0A0D12; }
+QWidget#SidePanel { background: #11161E; border: 1px solid #232B38; border-radius: 22px; }
+QWidget#ReelRail { background: #0E131A; border: 1px solid #202A36; border-radius: 20px; }
+QWidget#ReelCanvas { background: #101720; border: 2px solid #34434F; border-radius: 24px; }
+QLabel#SplashLogo, QLabel#Eyebrow { color: #4FE0B5; font-size: 12px; font-weight: 700; letter-spacing: 2px; }
+QLabel#SplashTitle { font-size: 30px; font-weight: 700; }
+QLabel#PanelTitle { font-size: 36px; font-weight: 700; line-height: 1.05; }
+QLabel#DetectedWord { font-size: 42px; font-weight: 800; color: #F7FAFF; min-height: 62px; }
+QLabel#StoryKicker { color: #4FE0B5; font-size: 12px; font-weight: 800; letter-spacing: 2px; }
+QLabel#StoryPrompt { color: #F7FAFF; font-size: 23px; font-weight: 800; min-height: 42px; }
+QLabel#StoryHint { color: #B9C4D3; font-size: 15px; font-weight: 600; }
+QLabel#StoryFeedback { color: #79E8C5; font-size: 12px; min-height: 24px; }
+QLabel#StoryTranscript { background: #0C1117; border: 1px solid #2A3C40; border-radius: 11px; padding: 9px; min-height: 34px; font-size: 14px; font-weight: 700; }
+QLabel#StoryCta { background: #173129; color: #8FF0D0; border: 1px solid #2D6655; border-radius: 11px; padding: 9px; font-size: 14px; font-weight: 700; }
+QLabel#CanvasBrand { color: #F7FAFF; font-size: 17px; font-weight: 900; letter-spacing: 2px; }
+QLabel#CanvasDetectedWord { color: #F7FAFF; font-size: 31px; font-weight: 900; min-height: 38px; }
+QLabel#ReelRailLogo { color: #F7FAFF; font-size: 30px; font-weight: 900; letter-spacing: 3px; }
+QLabel#ReelStatus { color: #9DA9BA; font-size: 14px; }
+QLabel#ReelDetectedWord { color: #F7FAFF; font-size: 34px; font-weight: 900; min-height: 52px; }
+QLabel#ReelFormat { color: #4FE0B5; font-size: 48px; font-weight: 900; }
+QLabel#ReelMeta { background: #18222A; color: #79E8C5; border-radius: 9px; padding: 8px 10px; font-weight: 700; }
+QLabel#StatusLabel { color: #9DA9BA; font-size: 15px; }
+QLabel#Muted, QLabel#Vocabulary { color: #8894A5; font-size: 12px; }
+QLabel#Privacy { color: #657185; font-size: 11px; }
+QLabel#DatasetBadge, QLabel#FpsBadge { background: #18222A; color: #79E8C5; border-radius: 9px; padding: 6px 10px; }
+QLabel#CameraState { color: #79E8C5; font-weight: 600; }
+QLabel#VideoSurface { background: #080A0E; border: 1px solid #232B38; border-radius: 20px; color: #657185; }
+QLabel#ReelVideoSurface { background: #06090D; border: 1px solid #283744; border-radius: 14px; color: #657185; }
+QLabel#Phrase { background: #0C1117; border: 1px solid #25303D; border-radius: 12px; padding: 14px; min-height: 46px; font-size: 17px; }
+QPushButton { background: #1A202A; border: 1px solid #2B3542; border-radius: 10px; padding: 9px 12px; }
+QPushButton:hover { background: #242D39; }
+QPushButton:disabled { background: #151B23; color: #596575; border-color: #232C37; }
+QPushButton#PrimaryButton { background: #4FE0B5; color: #07120F; border: none; font-weight: 700; }
+QPushButton#PrimaryButton:hover { background: #75E9C7; }
+QPushButton#PrimaryButton:disabled { background: #1C3833; color: #66857D; }
+QPushButton#ReelButton { border-color: #3B6358; color: #79E8C5; font-weight: 700; }
+QPushButton#ReelButton:checked { background: #4FE0B5; color: #07120F; border: none; }
+QComboBox, QSpinBox { background: #141A22; border: 1px solid #293340; border-radius: 9px; padding: 7px 10px; }
+QComboBox QAbstractItemView { background: #141A22; selection-background-color: #263441; }
+QProgressBar { background: #1A2029; border: none; border-radius: 5px; min-height: 10px; max-height: 10px; }
+QProgressBar::chunk { background: #4FE0B5; border-radius: 5px; }
+QMessageBox { background: #11161E; }

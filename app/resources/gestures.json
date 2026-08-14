@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "sets": {
+    "demo": {
+      "display_name": "Gestos genéricos MediaPipe — no LSU",
+      "language": "generic",
+      "disclaimer": "Gestos visuales de demostración. No representan un vocabulario oficial de LSU.",
+      "gestures": [
+        {"id": "Closed_Fist", "display": "Puño", "phrase": "Puño", "type": "static"},
+        {"id": "Open_Palm", "display": "Palma abierta", "phrase": "Palma abierta", "type": "static"},
+        {"id": "Pointing_Up", "display": "Índice arriba", "phrase": "Índice arriba", "type": "static"},
+        {"id": "Thumb_Down", "display": "Pulgar abajo", "phrase": "Pulgar abajo", "type": "static"},
+        {"id": "Thumb_Up", "display": "Pulgar arriba", "phrase": "Pulgar arriba", "type": "static"},
+        {"id": "Victory", "display": "Victoria", "phrase": "Victoria", "type": "static"},
+        {"id": "ILoveYou", "display": "Te quiero · gesto demo", "phrase": "Te quiero", "type": "static"}
+      ]
+    },
+    "lsu_local": {
+      "display_name": "Lengua de Señas Uruguaya — dataset local",
+      "language": "lsu-UY",
+      "disclaimer": "Vocabulario experimental entrenado localmente; no es un traductor completo.",
+      "source": {
+        "name": "Léxico TRELSU — Universidad de la República",
+        "url": "https://tuilsu.edu.uy/trelsu/",
+        "consulted": "2026-08-06"
+      },
+      "gestures": [
+        {"id": "1", "display": "1", "phrase": "1", "type": "static", "reference_status": "source-review-required"},
+        {"id": "2", "display": "2", "phrase": "2", "type": "static", "reference_status": "source-review-required"},
+        {"id": "3", "display": "3", "phrase": "3", "type": "static", "reference_status": "source-review-required"},
+        {"id": "4", "display": "4", "phrase": "4", "type": "static", "reference_status": "source-review-required"},
+        {"id": "5", "display": "5", "phrase": "5", "type": "static", "reference_status": "source-review-required"},
+        {"id": "hola", "display": "Hola", "phrase": "Hola", "type": "dynamic", "reference_status": "source-review-required"},
+        {"id": "gracias", "display": "Gracias", "phrase": "Gracias", "type": "dynamic", "reference_status": "source-review-required"},
+        {"id": "si", "display": "Sí", "phrase": "Sí", "type": "dynamic", "reference_status": "source-review-required"},
+        {"id": "no", "display": "No", "phrase": "No", "type": "dynamic", "reference_status": "source-review-required"},
+        {"id": "ayuda", "display": "Ayuda", "phrase": "Ayuda", "type": "dynamic", "reference_status": "source-review-required"},
+        {"id": "mal", "display": "Mal", "phrase": "Mal", "type": "dynamic", "reference_status": "source-review-required"},
+        {"id": "te_quiero", "display": "Te quiero", "phrase": "Te quiero", "type": "dynamic", "reference_status": "source-review-required"}
+      ]
+    }
+  }
+}
